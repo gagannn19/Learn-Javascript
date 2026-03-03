@@ -1,0 +1,6 @@
+1. Introduction to JavaScript
+Topics
+	•	What is JavaScript
+	•	History of JavaScript
+	•	How JavaScript works in browsers
+

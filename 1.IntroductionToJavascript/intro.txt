@@ -1,0 +1,17 @@
+What is JavaScript ?
+
+A JavaScript is a high-level, interpreted programming language mainly used to make web pages interactive and dynamic. It works with HTML, CSS and works in the browser and allows developers to create features like form validation, animations, dynamic content updates and communicate with servers using APIs. Today it is also used on the server side using technologies like Node.js.
+
+
+
+
+
+History of JavaScript
+
+Brendan Eich created JavaScript in 1995 while working at Netscape Communications. It was developed in only 10 days. The goal was to make web pages interactive instead of static. First Name: Mocha → LiveScript → JavaScript. The name JavaScript was chosen mainly for marketing because Java was very popular at that time.
+
+In 1997, JavaScript was standardized by ECMA International” means that the language rules were officially defined so all browsers follow the same specification. Before the same JavaScript code might work in one browser but fail in another. To solve this problem, the language rules were standardized. The official standard for JavaScript is called ECMAScript.
+
+In 2015, a major update called ECMAScript 6 (ES6) was released. Features like let and const, arrow functions, classes, modules, template literals were added.
+      
+In 2009, Node.js was created by Ryan Dahl. This allowed JavaScript to run on servers, not just in browsers. Now JavaScript can build: Backend servers, APIs, Full-stack applications
